@@ -123,10 +123,10 @@ DAYS_OF_SIMULATION=365
 STRATEGY_VERSION=1
 ```
 
-**Explanation:**
-**MODEL_NAME** → Choose algorithm to be used (DQN or PPO)
-**YEARS_OF_SIMULATION** → Number of full simulation cycles
-**DAYS_OF_SIMULATION** → Episode length
+**Explanation:**   
+**MODEL_NAME** → Choose algorithm to be used (DQN or PPO)   
+**YEARS_OF_SIMULATION** → Number of full simulation cycles   
+**DAYS_OF_SIMULATION** → Episode length   
 **STRATEGY_VERSION** → 
 
 
@@ -140,10 +140,10 @@ SOC_MIN=20
 SOC_MAX=90
 ```
 
-**Explanation:**
-**STEPS_PER_DAY** = 48 → 30-minute intervals
-**PV_PEAK** → Installed PV capacity
-**SOC_MIN / SOC_MAX** → Battery operating limits
+**Explanation:**   
+**STEPS_PER_DAY** = 48 → 30-minute intervals   
+**PV_PEAK** → Installed PV capacity   
+**SOC_MIN / SOC_MAX** → Battery operating limits   
 
 
 ### Energy Tariff (TOU) Configuration
