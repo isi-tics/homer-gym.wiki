@@ -1,5 +1,3 @@
-#  Home
-
 <img src="https://github.com/user-attachments/assets/b3f71fc4-4a8e-459e-af01-e86496cc7958" width="500">
 
 1. [What Is Homer-Gym?](##what-is-homer-gym?)
