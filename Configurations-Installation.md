@@ -217,6 +217,7 @@ Follow the steps of [configuration](#project-configuration-env_variablesenv) and
 
 5. Run project
 
+Inside the ```homer-gym``` folder, do:
 
 ```bash
 python main.py
