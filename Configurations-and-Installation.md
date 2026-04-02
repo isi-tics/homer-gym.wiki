@@ -1,5 +1,37 @@
 This guide walks through the complete setup process required to run ```Homer-Gym```, including dependencies, configurations, and environment variables.
 
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#prerequisites">About Prerequisites</a>
+      <ul>
+        <li><a href="#wandb-configuration">WandB Configuration</a></li>
+        <li><a href="#why-use-wandb">Why Use WandB?</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#project-configuration-env_variablesenv">Project Configuration (env_variables.env)</a>
+      <ul>
+        <li><a href="#homer-pro-configuration">HOMER Pro Configuration</a></li>
+          <ul>
+             <li><a href="#enegy-model-file">Enegy Model File</a></li>
+             <li><a href="#timing-parameters">Timing Parameters</a></li>
+          </ul>
+        <li><a href="#api-configuration">API Configuration</a></li>
+          <ul>
+             <li><a href="#required-variables">Required Variables</a></li>
+          </ul>
+        <li><a href="#ml-model-configuration">ML Model Configuration</a></li>
+        <li><a href="#environment-configuration">Environment Configuration</a></li>
+        <li><a href="#energy-tariff-tou-configuration">Energy Tariff (TOU) Configuration</a></li>
+        <li><a href=#penalty-configuration">Penalty Configuration</a></li>
+      </ul>
+    </li>
+    <li><a href="#install-requirements">Install Requirements</a></li>
+  </ol>
+</details>
+
 ## Prerequisites
 
 Before starting, make sure you have the softwares bellow installed (click to follow each installation guide):
