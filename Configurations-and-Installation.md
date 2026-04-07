@@ -63,11 +63,39 @@ pip install wandb
 2. Login to your account
 
 ```bash
-wandb login
+uv run wandb login
 ```
-You will be prompted to enter your API key, available at: https://wandb.ai/settings
 
-3. 
+Runing WandB login for the first time, you will receive a prompt with instructions to login and to find your API Key.   
+After pasting you API Key as requested, it will not be necessary to do these steps again.
+
+3. Create your project
+
+On the WandB website, create a new project with the same name specified in the settings - in this case, BESS-IA.    
+In case you want to change the project name, you will need to change the following scripts:
+
+ - `config/env_variables.env`
+
+```bash
+PROJECT_NAME="BESS-IA" #change for your project name
+```
+
+ - `config/settings.py`
+
+```bash
+PROJECT_NAME: str = os.environ.get("PROJECT_NAME", "BESS-IA") #change "BESS-IA" for your project name
+```
+
+ - `main.py`
+
+```bash
+wandb.init(project="BESS-IA", name=f"PriceArbitrage-{int(time.time())}") #change "BESS-IA" for your project name
+```
+
+4. Visualize the results
+
+The results sessions will be created automatically in your project on WandB after the program runs.
+
 
 ### Why Use WandB?
 
