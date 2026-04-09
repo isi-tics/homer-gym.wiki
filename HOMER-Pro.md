@@ -1,4 +1,27 @@
-In this page will be explained more deeply the configurations needed to use both HOMER Pro and SIMULINK.
+In this page will be explained more deeply the configurations needed to use HOMER Pro.
+
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#homer-pro">HOMER Pro</a>
+      <ul>
+        <li><a href="#what-is-homer-pro">What is HOMER Pro?</a></li>
+        <li><a href="#general-configuration-workflow">General Configuration Workflow</a></li>
+        <li><a href="#study-definition-design-tab">Study Definition (`Desing Tab`)</a></li>
+        <li><a href="#economic-parameters-design-tab">Economic Parameters (`Desing Tab`)</a></li>
+        <li><a href="#system-architecture">System Architecture</a></li>
+        <li><a href="#component-parametrization">Component Parametrization</a></li>
+        <li><a href="#core-execution-logic">Core Execution Logic</a></li>
+        <li><a href="#time-resolution">Time Resolution</a></li>
+        <li><a href="#enabling-external-control-custom-dispatch">Enabling External Control (Custom Dispatch)</a></li>
+        <li><a href="#tariffs-and-economic-signals">Tariffs and Economic Signals</a></li>
+        <li><a href="#what-homer-actually-delivers-to-the-controller">What HOMER Actually Delivers to the Controller</a></li>
+      </ul>
+    </li>
+  </ol>
+</details>
+
 
 ## HOMER Pro
 
