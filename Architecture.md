@@ -134,4 +134,4 @@ Within the architecture, this functionality is naturally integrated through the 
 This design ensures that logging remains decoupled from both the environment and the learning algorithm, preserving modularity while enabling full observability of the system.
 
 
-To know more about the training process go to [Models and Metrics]()
+To know more about the training process go to [Models and Metrics](https://github.com/isi-tics/homer-gym/wiki/Models-and-Metrics)
