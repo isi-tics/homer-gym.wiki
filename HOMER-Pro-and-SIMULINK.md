@@ -105,8 +105,3 @@ Once everything is configured correctly, HOMER provides, at each timestep:
 - Load and generation values
 - Cost signals (tariffs)
 - Operational constraints
-
----
-
-## SIMULINK
-
