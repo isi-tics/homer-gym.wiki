@@ -124,6 +124,8 @@ your_full_path/HOMER Energy/HOMER Pro x64/HomerPro.exe
 HOMER_APPLICATION_PATH="your_path/HOMER Energy/HOMER Pro x64/HomerPro.exe"
 ```
 
+Specific HOMER Pro configuration can be found in [HOMER Pro and SIMULINK](https://github.com/isi-tics/homer-gym/wiki/HOMER-Pro-and-SIMULINK)
+
 #### Enegy Model File
 
 You must provide a ```.homer``` file:
