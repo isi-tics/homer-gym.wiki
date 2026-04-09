@@ -1,3 +1,16 @@
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li><a href="#learning-model">Learning Model</a></li>
+    <li><a href="#learning-objective">Learning Objective</a></li>
+    <li><a href="#reward-function">Reward Function</a></li>
+    <li><a href="#metrics-and-logging">Metrics and Logging</a></li>
+    <li><a href="#evaluation-perspective">Evaluation Perspective</a></li>
+    <li><a href="#what-is-logged">What Is Logged</a></li>
+    <li><a href="#why-it-is-used">Why It Is Used</a></li>
+  </ol>
+</details>
+
 ## Learning Model
 
 The system uses a **Deep Q-Network (DQN)** as the learning algorithm responsible for decision-making.
